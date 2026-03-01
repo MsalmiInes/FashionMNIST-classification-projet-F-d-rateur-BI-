@@ -198,6 +198,8 @@ Swagger UI:
 To stop the containers:
 
 docker compose down
+
+
 🔹 Option 2: Run Locally (Development Mode)
 Backend (FastAPI)
 
