@@ -162,6 +162,84 @@ Semah Yaakoubi
 Dans le cadre d’un projet académique de Machine Learning et Business Intelligence.
 
 
+▶️ How to run the project
+
+This project can be executed either locally (development mode) or using Docker (recommended for deployment).
+
+🔹 Option 1: Run with Docker (Recommended)
+Prerequisites
+
+Docker
+
+Docker Compose
+
+Steps
+
+Clone the repository:
+
+git clone https://github.com/MsalmiInes/FashionMNIST-classification-projet-F-d-rateur-BI-.git
+cd classification-fashion-mnist
+
+Build and start the containers:
+
+docker compose up --build
+
+Access the application:
+
+Frontend (React):
+👉 http://localhost:5173
+
+Backend API (FastAPI):
+👉 http://localhost:8000
+
+Swagger UI:
+👉 http://localhost:8000/docs
+
+To stop the containers:
+
+docker compose down
+🔹 Option 2: Run Locally (Development Mode)
+Backend (FastAPI)
+
+Navigate to the backend folder:
+
+cd api
+
+Create a virtual environment (optional but recommended):
+
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Start the backend:
+
+uvicorn api.main:app --reload
+
+Backend will be available at:
+👉 http://127.0.0.1:8000
+
+Frontend (React)
+
+Navigate to the frontend folder:
+
+cd frontend
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Frontend will be available at:
+👉 http://localhost:5173
+
+
 
 📌 Remarques
 
